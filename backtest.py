@@ -51,6 +51,11 @@ def main() -> None:
         "Acciones con tendencia (42)": sleeve,
         "Cartera del bot (60/25/15)": bot,
         "VWCE comprar y mantener": bench.pct_change().fillna(0).reindex(close.index).fillna(0),
+        # Variantes para aislar efectos (no cambian la cartera del bot)
+        "Acciones comprar y mantener (42, a partes iguales)": sr.mean(axis=1),
+        "VT 85 / bitcoin 15 (sin acciones)": 0.85 * vt + 0.15 * btc,
+        "VT 60 / acciones con tendencia 40 (sin bitcoin)": 0.6 * vt + 0.4 * sleeve,
+        "VT 60 / acciones comprar y mantener 25 / bitcoin 15": 0.6 * vt + 0.25 * sr.mean(axis=1) + 0.15 * btc,
     }
 
     rows = []
