@@ -1,6 +1,8 @@
 name: comparar fuentes de precios
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   comparar:
     runs-on: ubuntu-latest
