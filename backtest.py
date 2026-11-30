@@ -46,6 +46,11 @@ def main() -> None:
     w = {t: a / total for t, a in ASSETS.items()}
     sl = STOCK_BUDGET / (sum(ASSETS.values()) + STOCK_BUDGET)
     bot = w["VT"] * vt + w["BTC-USD"] * btc + sl * sleeve
+    # Variante 1: al salir de tendencia, VT en vez de efectivo
+    sleeve_vt = ((pos * sr).add((1 - pos).mul(vt, axis=0), fill_value=0) - trades * FEE).mean(axis=1)
+    # Variante 2: tendencia más lenta (50/200)
+    pos50 = stocks.apply(lambda c: (c.rolling(50).mean() > c.rolling(200).mean()).shift(1).fillna(False).astype(float))
+    sleeve50 = (pos50 * sr - pos50.diff().abs().fillna(0) * FEE).mean(axis=1)
     scenarios = {
         "VT comprar y mantener": vt,
         "Acciones con tendencia (42)": sleeve,
@@ -56,6 +61,9 @@ def main() -> None:
         "VT 85 / bitcoin 15 (sin acciones)": 0.85 * vt + 0.15 * btc,
         "VT 60 / acciones con tendencia 40 (sin bitcoin)": 0.6 * vt + 0.4 * sleeve,
         "VT 60 / acciones comprar y mantener 25 / bitcoin 15": 0.6 * vt + 0.25 * sr.mean(axis=1) + 0.15 * btc,
+        "Bot con VT al salir de tendencia": w["VT"] * vt + w["BTC-USD"] * btc + sl * sleeve_vt,
+        "Bot con tendencia 50/200": w["VT"] * vt + w["BTC-USD"] * btc + sl * sleeve50,
+        "Bot con bitcoin 5 % (VT 70 / acciones 25 / BTC 5)": 0.70 * vt + 0.25 * sleeve + 0.05 * btc,
     }
 
     rows = []
