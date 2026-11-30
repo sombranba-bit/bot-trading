@@ -1,0 +1,23 @@
+name: comparar fuentes de precios
+on:
+  workflow_dispatch:
+jobs:
+  comparar:
+    runs-on: ubuntu-latest
+    env:
+      ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+      ALPACA_API_SECRET: ${{ secrets.ALPACA_API_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python compare_fuentes.py
+      - name: Guardar resultado
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/comparar_fuentes.csv
+          git commit -m "Comparación de fuentes de precios" || exit 0
+          git pull --rebase && git push

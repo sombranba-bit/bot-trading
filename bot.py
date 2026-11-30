@@ -25,6 +25,15 @@ from notify import telegram
 from strategy import signal
 
 
+def importe_refuerzo(t, valor, invested):
+    """Cuánto reponer en un activo de peso fijo que ha bajado de su objetivo; None si no hace falta o supera el tope."""
+    objetivo = ASSETS.get(t)
+    if not objetivo or valor >= 0.9 * objetivo:
+        return None
+    amount = round(objetivo - valor, 2)
+    return amount if invested + amount <= MAX_INVESTED else None
+
+
 def closes(ticker):
     if DATA_SOURCE == "alpaca":
         return closes_alpaca(ticker)
@@ -39,7 +48,7 @@ def closes_alpaca(ticker):
         df = CryptoHistoricalDataClient().get_crypto_bars(req).df
     else:
         client = StockHistoricalDataClient(os.environ["ALPACA_API_KEY"], os.environ["ALPACA_API_SECRET"])
-        req = StockBarsRequest(symbol_or_symbols=ticker, timeframe=TimeFrame.Day, start=start, feed="iex")
+        req = StockBarsRequest(symbol_or_symbols=ticker, timeframe=TimeFrame.Day, start=start, feed="iex", adjustment="all")
         df = client.get_stock_bars(req).df
     return bars_to_series(df)
 
@@ -100,6 +109,18 @@ def main() -> None:
 
     for t, symbol, want, is_in in decisions:
         key = symbol.replace("/", "")
+        if want and is_in and t in ASSETS:  # peso fijo: reponer si ha bajado de su objetivo
+            amount = importe_refuerzo(t, values.get(key, 0), invested)
+            if amount:
+                trading.submit_order(MarketOrderRequest(
+                    symbol=symbol, notional=amount, side=OrderSide.BUY,
+                    time_in_force=TimeInForce.GTC if t in CRYPTO else TimeInForce.DAY))
+                invested += amount
+                log_trade(symbol, "REFUERZO")
+                acciones.append(f"REFUERZO {symbol}")
+                avisos.append(f"🟢 <b>REFUERZO</b> {symbol} · vuelve a su peso objetivo")
+                print("REFUERZO", symbol, amount)
+            continue
         if want and not is_in:
             amount = round(ASSETS.get(t, STOCK_BUDGET / len(UNIVERSE)), 2)  # Alpaca admite 2 decimales
             if len(held) >= MAX_POSITIONS or invested + amount > MAX_INVESTED:
