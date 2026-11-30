@@ -47,6 +47,13 @@ def test_screen_sin_alerta_con_datos():
     assert avisos == [] and len(out) == len(UNIVERSE)
 
 
+def test_importe_refuerzo():
+    assert bot.importe_refuerzo("BTC-USD", 720, 80000) == 14280.0   # muy por debajo: repone hasta el objetivo
+    assert bot.importe_refuerzo("VT", 58000, 80000) is None        # 96,7 %: dentro de la tolerancia
+    assert bot.importe_refuerzo("BTC-USD", 720, 100000) is None    # superaría el tope de 110.000
+    assert bot.importe_refuerzo("AAPL", 0, 0) is None              # no es un activo de peso fijo
+
+
 if __name__ == "__main__":
-    test_bars_to_series(); test_screen_alerta_si_yahoo_falla(); test_screen_sin_alerta_con_datos()
-    print("OK: 3 pruebas")
+    test_bars_to_series(); test_screen_alerta_si_yahoo_falla(); test_screen_sin_alerta_con_datos(); test_importe_refuerzo()
+    print("OK: 4 pruebas")

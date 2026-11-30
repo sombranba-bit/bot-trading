@@ -1,39 +1,41 @@
 # bot-trading
 
-Bot de trading en **simulación (paper trading)**, con informe diario y pronósticos. No opera con dinero real.
+Bot de trading en **simulación (paper trading)**, con informe diario y pronósticos. No opera con dinero real. No es asesoramiento financiero.
 
 ## Cómo funciona
 
-- **Cesto**: el bot mantiene todas las acciones del universo (42) y cripto, con el mismo importe cada una.
-- **Filtro de caída**: si una acción cae más de un 20 % desde su máximo del último año, se vende. Vuelve a entrar al recuperarse.
-- **Pronósticos** (informativos, no operan): tres señales por activo (tendencia, momentum e infravaloración). Se publican en el panel y se evalúan a 90 días.
-- **Bot** (`bot.yml`): se ejecuta cada 30 minutos y ajusta las posiciones en Alpaca paper. Un solo aviso de Telegram por ejecución con los movimientos.
-- **Informe diario** (`daily.yml`): lunes a viernes, tras el cierre de EE. UU. Compara la simulación con el ETF VWCE, publica los pronósticos del día en `docs/index.html` y lo envía a Telegram si está configurado.
-- Cada acción se registra la primera vez que cumple 2 y 3 votos, y se evalúa a 90 días con el exceso frente a VWCE desde su fecha.
+- **Cartera** (`config.py`, `ASSETS`): VT (ETF mundial) 60.000 USD, comprar y mantener; 42 acciones de EE. UU. con 25.000 USD en total, con regla de tendencia (media de 20 días sobre la de 100); bitcoin 15.000 USD, comprar y mantener.
+- **Reposición de pesos:** si VT o bitcoin bajan del 90 % de su objetivo, el bot compra la diferencia, sin superar el tope `MAX_INVESTED`.
+- **Filtro de caída:** existe en `strategy.py`, pero está desactivado (`DROP = 1.0`).
+- **Bot** (`bot.yml`): cada 30 minutos ajusta las posiciones en Alpaca paper. Un aviso de Telegram por ejecución con los movimientos.
+- **Informe diario** (`daily.yml`): lunes a viernes, tras el cierre de EE. UU. Compara la simulación con VWCE, publica la página y envía el informe a Telegram.
+- **Pronósticos** (informativos, no operan): se registra cada cambio de señal de tendencia en `data/senales.csv` y se evalúa a 90 días frente a VWCE.
+- **Precios:** por defecto de Yahoo Finance. `DATA_SOURCE = "alpaca"` usa la API oficial de Alpaca; está apagado hasta comparar ambos orígenes.
 
 ## Ficheros
 
-- `config.py`: universo, benchmark, criterios y tamaño de operación.
-- `signals.py`: las tres señales.
-- `screen.py`: screening de infravaloración (datos de Yahoo Finance, no oficiales).
-- `bot.py`: órdenes en paper trading.
-- `report.py`: datos del informe y evaluación de pronósticos.
-- `page.py`: diseño de la página del informe.
-- `strategy.py`: filtro de caída y medias móviles (esta última solo para el backtest).
-- `backtest.py`: compara el cesto con filtro, el cesto sin filtro, la tendencia por activo y VWCE (`data/backtest.csv`).
+- `config.py`: universo, pesos, topes, costes y fuente de precios.
+- `bot.py`: órdenes en Alpaca paper y avisos.
+- `strategy.py`, `signals.py`: reglas de tendencia y señales.
+- `forecast.py`: registro de cambios de señal.
+- `screen.py`: screening de infravaloración (Yahoo Finance, no oficial). Avisa si Yahoo no devuelve datos para más de la mitad de las acciones.
+- `report.py`, `page.py`: informe diario y diseño de la página.
+- `backtest.py`: compara la cartera con VWCE y otras estrategias (`data/backtest.csv`).
+- `test_sources.py`: pruebas sin red. Se ejecutan con `python test_sources.py`.
 
-## Secretos necesarios (Settings → Secrets and variables → Actions)
+## Secretos (Settings → Secrets and variables → Actions)
 
 - `ALPACA_API_KEY`, `ALPACA_API_SECRET`: claves de paper trading.
-- `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`: opcionales, para recibir el informe por Telegram.
+- `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`: opcionales, para los avisos.
 
 ## Parar el bot
 
-Crear un fichero llamado `KILL_SWITCH` en la raíz del repo.
+Crear un fichero llamado `KILL_SWITCH` en la raíz del repositorio.
 
 ## Limitaciones
 
-- Los datos de infravaloración vienen de Yahoo Finance y pueden faltar o cambiar sin aviso.
+- Los datos de Yahoo Finance no son oficiales y pueden faltar o cambiar sin aviso.
 - Los precios objetivo de analistas suelen ser optimistas.
-- El backtest de 2018 a 2026 ya se ha visto, así que cualquier ajuste basado en él está contaminado. Lo que cuenta de verdad es el rendimiento en paper trading a partir de ahora.
-- Esto no es asesoramiento financiero.
+- El backtest de 2018 a 2026 ya se ha visto, así que cualquier ajuste basado en él está contaminado. Lo que cuenta es el rendimiento en paper trading desde el inicio.
+- Parte del resultado del backtest viene del bitcoin.
+- Los impuestos (ganancias patrimoniales) no están modelados.

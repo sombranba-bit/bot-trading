@@ -253,8 +253,8 @@ display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-
 .hero-gauge{position:relative;display:flex;justify-content:center}
 .cta{position:relative;display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--rule);background:var(--card);color:var(--ink);transition:transform .2s,box-shadow .25s,border-color .2s}
-.btn.main{background:var(--ink);border-color:transparent;color:var(--paper)}
-.btn.main:hover{opacity:.9}
+.btn.pri{background:var(--ink);border-color:transparent;color:var(--paper)}
+.btn.pri:hover{opacity:.9}
 .btn:hover{transform:translateY(-2px);border-color:var(--acc)}
 .btn .ic{width:18px;height:18px;transition:transform .25s}.btn:hover .ic{transform:translateX(3px)}
 .nav-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
@@ -679,7 +679,7 @@ def inicio(ctx) -> str:
     <h1 style="margin-top:12px">Aldana Trading<br><span class="h1-sub">VT, acciones y bitcoin</span></h1>
     <p>Simulación con 60 % en VT, 25 % en acciones con tendencia y 15 % en bitcoin, comparada con el ETF global VWCE.</p>
     <div class="cta">
-      <a class="btn main" href="#resumen">Abrir el panel {icon("arrow")}</a>
+      <a class="btn pri" href="#resumen">Abrir el panel {icon("arrow")}</a>
       <a class="btn" href="#evaluacion">Ver el backtest {icon("arrow")}</a>
     </div>
   </div>
