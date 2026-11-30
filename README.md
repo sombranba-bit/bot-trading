@@ -10,7 +10,7 @@ Bot de trading en **simulación (paper trading)**, con informe diario y pronóst
 - **Bot** (`bot.yml`): cada 30 minutos ajusta las posiciones en Alpaca paper. Un aviso de Telegram por ejecución con los movimientos.
 - **Informe diario** (`daily.yml`): lunes a viernes, tras el cierre de EE. UU. Compara la simulación con VWCE, publica la página y envía el informe a Telegram.
 - **Pronósticos** (informativos, no operan): se registra cada cambio de señal de tendencia en `data/senales.csv` y se evalúa a 90 días frente a VWCE.
-- **Precios:** por defecto de Yahoo Finance. `DATA_SOURCE = "alpaca"` usa la API oficial de Alpaca; está apagado hasta comparar ambos orígenes.
+- **Precios:** por defecto de Yahoo Finance. `DATA_SOURCE = "alpaca"` usa la API oficial de Alpaca, apagado por ahora. La comparación (`comparar_fuentes.yml`, `data/comparar_fuentes.csv`) da una diferencia media de 0,03 % entre ambos, pero hasta 2,4 % en algunos días, probablemente porque el feed gratuito IEX de Alpaca no recoge todas las operaciones. Por eso no se cambia.
 
 ## Ficheros
 
