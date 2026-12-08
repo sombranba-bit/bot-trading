@@ -1,9 +1,9 @@
 {
  "AAPL": {
-  "pe": 38.51559,
-  "price": 345.87,
-  "target": 347.35843,
-  "upside": 0.004303437707809277,
+  "pe": 38.915367,
+  "price": 349.46,
+  "target": 348.62158,
+  "upside": -0.0023991873175756018,
   "undervalued": false,
   "name": "Apple Inc.",
   "sector": "Technology",
@@ -12,10 +12,10 @@
   "web": "https://www.apple.com"
  },
  "MSFT": {
-  "pe": 23.486431,
-  "price": 450.0,
+  "pe": 23.933716,
+  "price": 458.57,
   "target": 636.17645,
-  "upside": 0.4137254444444445,
+  "upside": 0.3873049916043354,
   "undervalued": false,
   "name": "Microsoft Corporation",
   "sector": "Technology",
@@ -24,10 +24,10 @@
   "web": "https://www.microsoft.com"
  },
  "GOOGL": {
-  "pe": 14.902873,
-  "price": 285.39,
+  "pe": 15.02611,
+  "price": 287.75,
   "target": 394.38742,
-  "upside": 0.3819244542555802,
+  "upside": 0.3705905125977411,
   "undervalued": true,
   "name": "Alphabet Inc.",
   "sector": "Communication Services",
@@ -36,10 +36,10 @@
   "web": "https://abc.xyz"
  },
  "AMZN": {
-  "pe": 20.575586,
-  "price": 254.52,
-  "target": 326.34033,
-  "upside": 0.28217951438000943,
+  "pe": 20.635408,
+  "price": 255.26,
+  "target": 326.67368,
+  "upside": 0.2797683930110475,
   "undervalued": false,
   "name": "Amazon.com, Inc.",
   "sector": "Consumer Cyclical",
@@ -48,10 +48,10 @@
   "web": "https://www.amazon.com"
  },
  "NVDA": {
-  "pe": 14.909774,
-  "price": 138.81,
-  "target": 239.10759,
-  "upside": 0.7225530581370216,
+  "pe": 14.056927,
+  "price": 130.87,
+  "target": 236.59035,
+  "upside": 0.8078272331321157,
   "undervalued": true,
   "name": "NVIDIA Corporation",
   "sector": "Technology",
@@ -60,10 +60,10 @@
   "web": "https://www.nvidia.com"
  },
  "META": {
-  "pe": 20.643353,
-  "price": 625.7,
+  "pe": 21.464863,
+  "price": 650.6,
   "target": 844.2607,
-  "upside": 0.3493058973949177,
+  "upside": 0.29766477098063326,
   "undervalued": false,
   "name": "Meta Platforms, Inc.",
   "sector": "Communication Services",
@@ -72,10 +72,10 @@
   "web": "https://www.meta.com"
  },
  "JPM": {
-  "pe": 13.332634,
-  "price": 317.85,
+  "pe": 13.203859,
+  "price": 314.78,
   "target": 373.125,
-  "upside": 0.17390278433223205,
+  "upside": 0.1853516741851453,
   "undervalued": true,
   "name": "JPMorgan Chase & Co.",
   "sector": "Financial Services",
@@ -84,10 +84,10 @@
   "web": "https://www.jpmorganchase.com"
  },
  "JNJ": {
-  "pe": 40.711685,
-  "price": 268.29,
+  "pe": 40.654022,
+  "price": 267.91,
   "target": 279.93817,
-  "upside": 0.043416340527041575,
+  "upside": 0.04489630846179682,
   "undervalued": false,
   "name": "Johnson & Johnson",
   "sector": "Healthcare",
@@ -96,10 +96,10 @@
   "web": "https://www.jnj.com"
  },
  "PG": {
-  "pe": 26.487953,
-  "price": 175.88,
+  "pe": 26.621988,
+  "price": 176.77,
   "target": 177.95651,
-  "upside": 0.011806402092335855,
+  "upside": 0.006712168354358727,
   "undervalued": false,
   "name": "The Procter & Gamble Company",
   "sector": "Consumer Defensive",
@@ -108,10 +108,10 @@
   "web": "https://www.pginvestor.com"
  },
  "XOM": {
-  "pe": 16.69753,
-  "price": 162.3,
-  "target": 184.77274,
-  "upside": 0.13846420209488586,
+  "pe": 16.699278,
+  "price": 162.15,
+  "target": 184.54546,
+  "upside": 0.1381156953438174,
   "undervalued": false,
   "name": "ExxonMobil Holdings Corporation",
   "sector": "Energy",
@@ -120,10 +120,10 @@
   "web": "https://corporate.exxonmobil.com"
  },
  "KO": {
-  "pe": 28.235989,
-  "price": 95.72,
-  "target": 99.76,
-  "upside": 0.04220643543669045,
+  "pe": 28.418877,
+  "price": 96.34,
+  "target": 99.96,
+  "upside": 0.03757525430766018,
   "undervalued": false,
   "name": "The Coca-Cola Company",
   "sector": "Consumer Defensive",
@@ -132,10 +132,10 @@
   "web": "https://www.coca-colacompany.com"
  },
  "PEP": {
-  "pe": 17.379875,
-  "price": 138.17,
-  "target": 141.27274,
-  "upside": 0.022455960049214907,
+  "pe": 17.314465,
+  "price": 137.65,
+  "target": 141.36365,
+  "upside": 0.02697893207410096,
   "undervalued": false,
   "name": "PepsiCo, Inc.",
   "sector": "Consumer Defensive",
@@ -144,10 +144,10 @@
   "web": "https://www.pepsico.com"
  },
  "WMT": {
-  "pe": 45.927536,
-  "price": 126.76,
+  "pe": 45.550724,
+  "price": 125.72,
   "target": 136.80489,
-  "upside": 0.07924337330388131,
+  "upside": 0.08817125357938282,
   "undervalued": false,
   "name": "Walmart Inc.",
   "sector": "Consumer Defensive",
@@ -156,10 +156,10 @@
   "web": "https://www.stock.walmart.com"
  },
  "HD": {
-  "pe": 24.70845,
-  "price": 356.79,
+  "pe": 24.458334,
+  "price": 352.2,
   "target": 375.65625,
-  "upside": 0.05287774321029182,
+  "upside": 0.0665992333901193,
   "undervalued": false,
   "name": "The Home Depot, Inc.",
   "sector": "Consumer Cyclical",
@@ -168,10 +168,10 @@
   "web": "https://www.homedepot.com"
  },
  "V": {
-  "pe": 34.98133,
-  "price": 430.97,
-  "target": 456.23578,
-  "upside": 0.05862537995684147,
+  "pe": 35.19156,
+  "price": 433.56,
+  "target": 456.97263,
+  "upside": 0.05400089952947673,
   "undervalued": false,
   "name": "Visa Inc.",
   "sector": "Financial Services",
@@ -180,10 +180,10 @@
   "web": "https://corporate.visa.com"
  },
  "MA": {
-  "pe": 34.95866,
-  "price": 668.06,
-  "target": 727.4103,
-  "upside": 0.08883977487052075,
+  "pe": 35.29827,
+  "price": 674.55,
+  "target": 731.58374,
+  "upside": 0.08455079682751476,
   "undervalued": false,
   "name": "Mastercard Incorporated",
   "sector": "Financial Services",
@@ -192,10 +192,10 @@
   "web": "https://www.mastercard.com"
  },
  "UNH": {
-  "pe": 20.671232,
-  "price": 362.16,
+  "pe": 20.468037,
+  "price": 358.6,
   "target": 473.69345,
-  "upside": 0.30796733487961103,
+  "upside": 0.3209521751254878,
   "undervalued": false,
   "name": "UnitedHealth Group Incorporated",
   "sector": "Healthcare",
@@ -204,10 +204,10 @@
   "web": "https://www.unitedhealthgroup.com"
  },
  "PFE": {
-  "pe": 41.826088,
-  "price": 28.86,
+  "pe": 41.913044,
+  "price": 28.92,
   "target": 30.25962,
-  "upside": 0.04849688149688158,
+  "upside": 0.04632157676348547,
   "undervalued": false,
   "name": "Pfizer Inc.",
   "sector": "Healthcare",
@@ -216,10 +216,10 @@
   "web": "https://www.pfizer.com"
  },
  "MRK": {
-  "pe": 146.0202,
-  "price": 144.56,
+  "pe": 144.49495,
+  "price": 143.05,
   "target": 161.56346,
-  "upside": 0.11762216380741553,
+  "upside": 0.1294195036700454,
   "undervalued": false,
   "name": "Merck & Co., Inc.",
   "sector": "Healthcare",
@@ -228,10 +228,10 @@
   "web": "https://www.merck.com"
  },
  "CSCO": {
-  "pe": 29.111702,
-  "price": 109.46,
+  "pe": 29.425531,
+  "price": 110.64,
   "target": 129.04167,
-  "upside": 0.17889338571167568,
+  "upside": 0.16632022776572675,
   "undervalued": false,
   "name": "Cisco Systems, Inc.",
   "sector": "Technology",
@@ -241,9 +241,9 @@
  },
  "INTC": {
   "pe": null,
-  "price": 58.51,
+  "price": 55.64,
   "target": 89.2093,
-  "upside": 0.5246846692873013,
+  "upside": 0.6033303378864125,
   "undervalued": false,
   "name": "Intel Corporation",
   "sector": "Technology",
@@ -252,10 +252,10 @@
   "web": "https://www.intel.com"
  },
  "IBM": {
-  "pe": 23.089588,
-  "price": 270.61,
-  "target": 260.31207,
-  "upside": -0.038054506485347916,
+  "pe": 22.873718,
+  "price": 268.08,
+  "target": 260.18707,
+  "upside": -0.029442442554461268,
   "undervalued": false,
   "name": "International Business Machines Corporation",
   "sector": "Technology",
@@ -264,10 +264,10 @@
   "web": "https://www.ibm.com"
  },
  "ORCL": {
-  "pe": 15.285266,
-  "price": 97.52,
+  "pe": 14.858934,
+  "price": 94.8,
   "target": 236.184,
-  "upside": 1.4219031993437246,
+  "upside": 1.4913924050632912,
   "undervalued": true,
   "name": "Oracle Corporation",
   "sector": "Technology",
@@ -276,10 +276,10 @@
   "web": "https://www.oracle.com"
  },
  "DIS": {
-  "pe": 23.095915,
-  "price": 130.03,
+  "pe": 23.61279,
+  "price": 132.94,
   "target": 131.34355,
-  "upside": 0.010101899561639538,
+  "upside": -0.012008800962840405,
   "undervalued": false,
   "name": "The Walt Disney Company",
   "sector": "Communication Services",
@@ -288,10 +288,10 @@
   "web": "https://thewaltdisneycompany.com"
  },
  "NKE": {
-  "pe": 16.701925,
-  "price": 34.74,
+  "pe": 16.4375,
+  "price": 34.19,
   "target": 36.52632,
-  "upside": 0.05141968911917094,
+  "upside": 0.06833343082772747,
   "undervalued": false,
   "name": "NIKE, Inc.",
   "sector": "Consumer Cyclical",
@@ -300,10 +300,10 @@
   "web": "https://www.nike.com"
  },
  "MCD": {
-  "pe": 22.518988,
-  "price": 284.64,
+  "pe": 22.473892,
+  "price": 284.07,
   "target": 297.9655,
-  "upside": 0.046815275435638126,
+  "upside": 0.04891576019995081,
   "undervalued": false,
   "name": "McDonald's Corporation",
   "sector": "Consumer Cyclical",
@@ -312,10 +312,10 @@
   "web": "https://www.mcdonalds.com"
  },
  "BA": {
-  "pe": 17.49123,
-  "price": 169.49,
-  "target": 233.03703,
-  "upside": 0.37493085137766236,
+  "pe": 17.026833,
+  "price": 164.99,
+  "target": 232.88889,
+  "upside": 0.4115333656585247,
   "undervalued": true,
   "name": "The Boeing Company",
   "sector": "Industrials",
@@ -324,10 +324,10 @@
   "web": "https://www.boeing.com"
  },
  "CAT": {
-  "pe": 23.0157,
-  "price": 586.44,
+  "pe": 22.122843,
+  "price": 563.69,
   "target": 807.2604,
-  "upside": 0.37654389195825644,
+  "upside": 0.43209991307278806,
   "undervalued": false,
   "name": "Caterpillar Inc.",
   "sector": "Industrials",
@@ -336,10 +336,10 @@
   "web": "https://www.caterpillar.com"
  },
  "GE": {
-  "pe": 38.493713,
-  "price": 336.82,
+  "pe": 38.496525,
+  "price": 332.61,
   "target": 378.42856,
-  "upside": 0.1235335193872098,
+  "upside": 0.13775460749827118,
   "undervalued": false,
   "name": "GE Aerospace",
   "sector": "Industrials",
@@ -348,10 +348,10 @@
   "web": "https://www.geaerospace.com"
  },
  "T": {
-  "pe": 12.245989,
-  "price": 22.9,
-  "target": 27.54348,
-  "upside": 0.20277205240174667,
+  "pe": 12.28877,
+  "price": 22.98,
+  "target": 27.43478,
+  "upside": 0.1938546562228025,
   "undervalued": true,
   "name": "AT&T Inc.",
   "sector": "Communication Services",
@@ -360,10 +360,10 @@
   "web": "https://www.att.com"
  },
  "VZ": {
-  "pe": 12.359694,
-  "price": 48.45,
-  "target": 50.10455,
-  "upside": 0.03414963880288968,
+  "pe": 12.428572,
+  "price": 48.72,
+  "target": 50.22727,
+  "upside": 0.03093739737274226,
   "undervalued": false,
   "name": "Verizon Communications Inc.",
   "sector": "Communication Services",
@@ -372,10 +372,10 @@
   "web": "https://www.verizon.com"
  },
  "CVX": {
-  "pe": 15.832214,
-  "price": 212.31,
+  "pe": 15.81059,
+  "price": 212.02,
   "target": 243.45833,
-  "upside": 0.14671155385992174,
+  "upside": 0.14828002075275903,
   "undervalued": false,
   "name": "Chevron Corporation",
   "sector": "Energy",
@@ -384,10 +384,10 @@
   "web": "https://www.chevron.com"
  },
  "BAC": {
-  "pe": 11.169451,
-  "price": 46.8,
-  "target": 61.84783,
-  "upside": 0.3215348290598292,
+  "pe": 11.107399,
+  "price": 46.54,
+  "target": 61.58696,
+  "upside": 0.32331241942415123,
   "undervalued": true,
   "name": "Bank of America Corporation",
   "sector": "Financial Services",
@@ -396,10 +396,10 @@
   "web": "https://www.bankofamerica.com"
  },
  "WFC": {
-  "pe": 11.302944,
-  "price": 80.59,
-  "target": 96.64,
-  "upside": 0.19915622285643386,
+  "pe": 11.199158,
+  "price": 79.85,
+  "target": 96.8,
+  "upside": 0.21227301189730752,
   "undervalued": true,
   "name": "Wells Fargo & Company",
   "sector": "Financial Services",
@@ -408,10 +408,10 @@
   "web": "https://www.wellsfargo.com"
  },
  "C": {
-  "pe": 11.363547,
-  "price": 116.59,
+  "pe": 11.231968,
+  "price": 115.24,
   "target": 149.19565,
-  "upside": 0.2796607770820825,
+  "upside": 0.2946515966678238,
   "undervalued": true,
   "name": "Citigroup Inc.",
   "sector": "Financial Services",
@@ -420,10 +420,10 @@
   "web": "https://www.citigroup.com"
  },
  "MMM": {
-  "pe": 28.662687,
-  "price": 192.04,
-  "target": 193.66118,
-  "upside": 0.008441887106852786,
+  "pe": 28.519403,
+  "price": 191.08,
+  "target": 193.89647,
+  "upside": 0.014739742516223453,
   "undervalued": false,
   "name": "3M Company",
   "sector": "Industrials",
@@ -432,10 +432,10 @@
   "web": "https://www.3m.com"
  },
  "HON": {
-  "pe": 11.538919,
-  "price": 232.74,
-  "target": 253.86957,
-  "upside": 0.09078615622583142,
+  "pe": 11.41522,
+  "price": 230.245,
+  "target": 255.43478,
+  "upside": 0.10940424330604359,
   "undervalued": false,
   "name": "Honeywell International Inc.",
   "sector": "Industrials",
@@ -444,10 +444,10 @@
   "web": "https://www.honeywell.com"
  },
  "LLY": {
-  "pe": 46.22103,
-  "price": 1424.07,
+  "pe": 46.366116,
+  "price": 1428.54,
   "target": 1491.9231,
-  "upside": 0.047647306663296085,
+  "upside": 0.044369146121214786,
   "undervalued": false,
   "name": "Eli Lilly and Company",
   "sector": "Healthcare",
@@ -456,10 +456,10 @@
   "web": "https://www.lilly.com"
  },
  "ABBV": {
-  "pe": 49.750854,
-  "price": 289.55,
+  "pe": 49.71993,
+  "price": 289.37,
   "target": 317.14816,
-  "upside": 0.09531396995337604,
+  "upside": 0.09599530013477553,
   "undervalued": false,
   "name": "AbbVie Inc.",
   "sector": "Healthcare",
@@ -468,10 +468,10 @@
   "web": "https://www.abbvie.com"
  },
  "AMGN": {
-  "pe": 28.136232,
-  "price": 485.35,
-  "target": 443.779,
-  "upside": -0.08565159163490266,
+  "pe": 27.899132,
+  "price": 481.26,
+  "target": 444.21234,
+  "upside": -0.07698055105348467,
   "undervalued": false,
   "name": "Amgen Inc.",
   "sector": "Healthcare",
@@ -480,8 +480,8 @@
   "web": "https://www.amgen.com"
  },
  "SPY": {
-  "pe": 22.086891,
-  "price": 728.08,
+  "pe": 21.87636,
+  "price": 721.14,
   "target": null,
   "upside": null,
   "undervalued": false,
@@ -492,8 +492,8 @@
   "web": ""
  },
  "QQQ": {
-  "pe": 24.5791,
-  "price": 654.41,
+  "pe": 24.194117,
+  "price": 644.16,
   "target": null,
   "upside": null,
   "undervalued": false,
