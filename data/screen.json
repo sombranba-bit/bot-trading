@@ -24,7 +24,7 @@
   "web": "https://www.microsoft.com"
  },
  "GOOGL": {
-  "pe": 15.311553,
+  "pe": 15.295562,
   "price": 292.91,
   "target": 391.76465,
   "upside": 0.33749155030555444,
@@ -144,7 +144,7 @@
   "web": "https://www.pepsico.com"
  },
  "WMT": {
-  "pe": 47.418247,
+  "pe": 45.184784,
   "price": 124.71,
   "target": 136.5238,
   "upside": 0.09473017400368855,
@@ -156,7 +156,7 @@
   "web": "https://www.stock.walmart.com"
  },
  "HD": {
-  "pe": 23.083334,
+  "pe": 23.326315,
   "price": 332.4,
   "target": 375.65625,
   "upside": 0.13013312274368238,
@@ -168,7 +168,7 @@
   "web": "https://www.homedepot.com"
  },
  "V": {
-  "pe": 36.315746,
+  "pe": 35.936546,
   "price": 447.41,
   "target": 462.65683,
   "upside": 0.0340779821640107,
@@ -204,7 +204,7 @@
   "web": "https://www.unitedhealthgroup.com"
  },
  "PFE": {
-  "pe": 38.157143,
+  "pe": 38.710144,
   "price": 26.71,
   "target": 29.68269,
   "upside": 0.11129502059153884,
@@ -216,7 +216,7 @@
   "web": "https://www.pfizer.com"
  },
  "MRK": {
-  "pe": 140.26262,
+  "pe": 138.86,
   "price": 138.86,
   "target": 161.38461,
   "upside": 0.16221093187382962,
@@ -288,7 +288,7 @@
   "web": "https://thewaltdisneycompany.com"
  },
  "NKE": {
-  "pe": 17.42932,
+  "pe": 18.702248,
   "price": 33.29,
   "target": 35.40789,
   "upside": 0.06361940522679488,
@@ -360,7 +360,7 @@
   "web": "https://www.att.com"
  },
  "VZ": {
-  "pe": 13.084184,
+  "pe": 13.017767,
   "price": 51.29,
   "target": 50.31818,
   "upside": -0.018947553129264993,
@@ -372,7 +372,7 @@
   "web": "https://www.verizon.com"
  },
  "CVX": {
-  "pe": 15.398678,
+  "pe": 15.099351,
   "price": 209.73,
   "target": 241.52,
   "upside": 0.15157583559815002,
@@ -384,7 +384,7 @@
   "web": "https://www.chevron.com"
  },
  "BAC": {
-  "pe": 11.324582,
+  "pe": 11.406251,
   "price": 47.45,
   "target": 61.19565,
   "upside": 0.28968703898840875,
@@ -408,7 +408,7 @@
   "web": "https://www.wellsfargo.com"
  },
  "C": {
-  "pe": 10.937622,
+  "pe": 10.958984,
   "price": 112.22,
   "target": 147.60417,
   "upside": 0.3153107289253254,
@@ -456,7 +456,7 @@
   "web": "https://www.lilly.com"
  },
  "ABBV": {
-  "pe": 50.278347,
+  "pe": 50.71404,
   "price": 292.62,
   "target": 318.64285,
   "upside": 0.08893052422937608,
