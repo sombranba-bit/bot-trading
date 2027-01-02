@@ -156,7 +156,7 @@
   "web": "https://www.stock.walmart.com"
  },
  "HD": {
-  "pe": 22.446314,
+  "pe": 22.541225,
   "price": 319.86,
   "target": 375.65625,
   "upside": 0.1744395985743763,
@@ -242,8 +242,8 @@
  "INTC": {
   "pe": null,
   "price": 55.52,
-  "target": 86.80952,
-  "upside": 0.5635720461095102,
+  "target": 87.21951,
+  "upside": 0.5709565922190201,
   "undervalued": false,
   "name": "Intel Corporation",
   "sector": "Technology",
@@ -336,7 +336,7 @@
   "web": "https://www.caterpillar.com"
  },
  "GE": {
-  "pe": 39.50869,
+  "pe": 38.966858,
   "price": 340.96,
   "target": 379.27274,
   "upside": 0.11236725715626483,
